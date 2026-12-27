@@ -1,8 +1,0 @@
-.venv/
-__pycache__/
-*.py[cod]
-Dataset/
-models/
-results/
-.torch-cache/
-.pytest_cache/
